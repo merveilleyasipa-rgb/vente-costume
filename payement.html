@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>payement</title>
+   <link rel="stylesheet" href="Style1.css">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="header-home">
+
+        <!--menu-->
+        <header>
+            <div class="logo_link">
+                <a href="" class="logo">BOUTIQUE POUR COSTUME EN LIGNE</a>
+                <div class="menu_link">
+                    <a href="index.html">ACCEUIL</a>
+                    <a href="apropos.html">A PROPOS</a>
+                    <a href="NOS PRODUITS.html">NOS PRODUITS</a>
+                    <a href="contact.html">CONTACT</a>
+                  
+                </div>
+                 <!--responsive menu-->
+                 <div class="sidebar" id="mysidebar">
+                    <div class="closebtn" onclick="closeNav()">
+                        <img src="kampala.jpg">
+                    </div>
+                        <a href="index.html">ACCEUIL</a>
+                        <a href="apropos.html">A PROPOS</a>
+                        <a href="NOS PRODUITS.html">NOS PRODUITS</a>
+                        <a href="contact.html">CONTACT</a>
+                        
+                       
+                    
+                 </div>
+                 <div id="main">
+                    <button class="openbtn" onclick="openNav()">
+                        <img src="dubai.jpeg">
+                    </button>
+                 </div>
+
+                  <!--responsive menu-->
+
+
+               
+            </div>
+        </header>
+    </section>
+    <footer>
+        <p>ENREGISTREMENT|
+            <span>PAYEMENT</span> | ET RESERVATION</p>
+    </footer>
+       <section id="contact">
+        <h1 class="title">PAYEMENT</h1>
+        <form action="">
+             <div class="left-right">
+                 <div class="left">  
+                     <label for="">NOM de l'operateur</label>
+                     <input type="text">
+                     <label for="">OBJET</label>
+                     <input type="text">
+                     <label for="">Nom du costume desirer</label>
+                     <input type="number">
+                     
+                 </div>  
+                 <div class="right">
+                    <label for="">PAYS</label>
+                    <input type="text">
+                     <label for="">NUMERO</label>
+                     <input type="text">
+                    
+                 </div>
+                 
+             </div>
+             <button>EFFECTUER LA COMMANDE</button>
+             <script>
+                var menu_toggle=document.querySelector('#contact button');
+                menu_toggle.onclick=function(){
+                    alert("COMMANDE effectuer avec succes")
+                }
+            </script>
+            <script src="script.js"></script>
+            
+        </form>
+       </section>
+    
+</body>
+</html>
